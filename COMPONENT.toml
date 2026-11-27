@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-winboat"
+version = "0.1.0"
+category = "app-environment"
+description = "WinBoat Windows application container runtime for SigmaOS"
