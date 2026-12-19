@@ -1,6 +1,6 @@
 ---
 name: sigmaos-winboat-maintenance
-description: Maintain SigmaOS-winboat (system): WinBoat Windows application container runtime for SigmaOS
+description: "Maintain SigmaOS-winboat (system): WinBoat Windows application container runtime for SigmaOS"
 ---
 
 # SigmaOS-winboat Maintenance & Parity Skill
