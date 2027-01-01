@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: WinBoat Windows application container runtime for SigmaOS
- WinBoat Windows application container runtime for SigmaOS
+ SigmaOS component: WinBoat Windows application container runtime for SigmaOS
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
