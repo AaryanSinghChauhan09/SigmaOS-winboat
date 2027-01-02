@@ -1,0 +1,1 @@
+**SigmaOS-winboat** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-winboat) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-winboat/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
