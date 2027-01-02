@@ -1,6 +1,7 @@
 ## SigmaOS-winboat
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-winboat — Development Plan
 - [winboat_Wiki](winboat_Wiki.md) — SigmaOS-winboat Component Wiki
 
 ## Fleet
